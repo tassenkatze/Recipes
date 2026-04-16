@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# IDE files
+.vs/
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# OS junk
+.DS_Store
+
+# Docker
+Dockerfile
+docker-compose.yml
+
+# User secrets
+*.user
+*.suo
+``
