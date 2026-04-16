@@ -20,4 +20,3 @@ docker-compose.yml
 # User secrets
 *.user
 *.suo
-``
